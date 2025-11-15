@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture Hub</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="cultre.css">
+      <!-- Header   <style>
+        .button-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .dynamic-button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .portfolio {
+        padding: 50px 0;
+    }
+
+    .divider {
+        border: 2px solid #000;
+        width: 50px;
+        margin: 0 auto 30px;
+    }
+
+    .section-title {
+        text-align: center;
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .gallery-item {
+        flex: 0 0 calc(30% - 20px);
+        margin: 10px;
+    }
+
+    .card {
+        position: relative;
+        width: 100%;
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+        border-radius: 10px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+        transform: scale(1.1);
+    }
+
+    .card-body {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 10px;
+        background-color: rgba(0, 0, 0, 0.7);
+        color: #fff;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        transition: background-color 0.3s ease;
+    }
+
+    .card:hover .card-body {
+        background-color: rgba(0, 0, 0, 0.9);
+    }
+
+    .card-body p {
+        margin: 0;
+    }
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f5f5f5;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 50px;
+    }
+
+    .section-title {
+        text-align: center;
+        font-size: 36px;
+        color: #333;
+        margin-bottom: 30px;
+        text-transform: uppercase;
+    }
+
+    .about-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .about-content img {
+        max-width: 40%;
+        border-radius: 10px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-text {
+        max-width: 55%;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    .about-text p {
+        font-size: 18px;
+        line-height: 1.6;
+        color: #666;
+    }
+
+    @media (max-width: 768px) {
+        .about-content {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .about-content img {
+            max-width: 80%;
+            margin-bottom: 20px;
+        }
+
+        .about-text {
+            max-width: 100%;
+        }
+    }
+    </style>-->
+         <style>
+        .button-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .dynamic-button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .portfolio {
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .divider {
+            border: 2px solid #fff;
+            width: 20%;
+            margin: 0 auto 30px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: #2ecc17;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .gallery-item {
+            flex: 0 0 calc(30% - 20px);
+            margin: 10px;
+        }
+
+        .card {
+            position: relative;
+            width: 100%;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        .card-body {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 10px;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        .card:hover .card-body {
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+
+        .card-body p {
+            margin: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 25px;
+             background: linear-gradient(to bottom, #F4C430, #F4C433, #F4C438);
+            color: white;
+        }
+
+        .about-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .about-content img {
+            max-width: 40%;
+            border-radius: 10px;
+            box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text {
+            max-width: 55%;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text h2 {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .about-content img {
+                max-width: 80%;
+                margin-bottom: 20px;
+            }
+
+            .about-text {
+                max-width: 100%;
+            }
+        }
+
+       
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 50px;
+            margin-right: 8px;
+        }
+
+        .login-btn {
+            background: white;
+            color: #275360;
+            font-size: 1rem;
+            font-weight: 800;
+            padding: 10px 18px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.15s ease;
+        }
+
+        .bg {
+            background: linear-gradient(pink, #9198e5);
+        }
+
+        .login-btn:hover {
+            background: #ff0080;
+            color: white;
+        }
+
+        .about {
+            background: yellow;
+            padding: 90px 5px;
+            text-align: center;
+        }
+
+        .footer {
+            background: linear-gradient(to bottom, #F4C430, #F4C433, #F4C438);
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .footer a {
+            text-decoration: none;
+            color: #fff;
+            margin: 0 15px;
+        }
+    </style>
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header fixed-top">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-md-6">
+                    <div class="logo d-flex align-items-center">
+                        <img src="/home/rguktongole/c2.png" style="width:70px;border-radius: 50%;background-color: #ff69b4;" alt="Your Logo">
+                        <h3 class="mb-0"><b>Culture Hub</b></h3>
+                    </div>
+                </div>
+                <div class="col-md-6.4 text-left">
+                    <a href="#home" style="color:white;text-decoration:none" class="btn btn-link"><i class="fas fa-home"></i> HOME</a>
+                    <a href="#portfolio" style="color:white;text-decoration:none;font-size: 19px;" class="btn btn-link">SERVICES</a>
+                    <a href="#about" style="color:white;text-decoration:none" class="btn btn-link"><i class="fas fa-info-circle"></i> ABOUT US</a>
+                    <a href="#contact" style="color:white;text-decoration:none" class="btn btn-link"><i class="fas fa-info-circle"></i> CONTACT US</a>
+                    <button class="login-btn btn btn-outline-light" id="open-login-button"><a href="loginp.html">LOG IN</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Home Section -->
+    <div id="home" style="position: relative;">    
+        <img src="/home/rguktongole/c.jpg" style="width: 100%; height: 670px;" class="img-fluid">
+        <div style="position: absolute; top: 60%; left: 0; transform: translate(-50%, -50%); color: white;  padding:0 10px 10px 670px">
+            <h1 style="font-size: 40px; font-weight: bold; background: linear-gradient(to right, #f1d700, #ffa07a, #ff69b4); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">WELCOME TO, CULTURE HUB</h1>
+            <p style="font-size:25px">Explore and discover diverse cultures from around the world.</p>
+            <p style="font-size:18px;line-height:2.5"></p>
+            <button class="login-btn btn btn-outline-light" id="open-login-button">Know More</button>
+        </div>
+    </div>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+    <hr class="divider">
+    <h2 class="section-title"><u>Categories</u></h2> 
+    <div class="gallery">
+        <div class="gallery-item">
+            <div class="card" style="background-image: url('/home/rguktongole/Downloads/food.jpg');">
+                <div class="card-body">
+                    <p>Explore different cuisines from around the world.</p>
+                </div>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <div class="card" style="background-image: url('/home/rguktongole/Downloads/lang.jpg');">
+                <div class="card-body">
+                    <p>Discover new languages and cultures.</p>
+                </div>
+            </div>
+        </div>
+<div class="gallery-item">
+    <div class="card" style="background-image: url('/home/rguktongole/Downloads/dress.jpg');">
+        <div class="card-body">
+            <p>Learn about traditional dresses and fashion trends.</p>
+        </div>
+    </div>
+</div>
+<div class="gallery-item">
+    <div class="card" style="background-image: url('/home/rguktongole/Downloads/tour.jpg');">
+        <div class="card-body">
+            <p>Embark on virtual tours to iconic landmarks.</p>
+        </div>
+    </div>
+</div>
+<div class="gallery-item">
+    <div class="card" style="background-image: url('/home/rguktongole/Downloads/handicrafts.jpeg');">
+        <div class="card-body">
+            <p>Appreciate intricate handicrafts from various cultures.</p>
+        </div>
+    </div>
+</div>
+<div class="gallery-item">
+    <div class="card" style="background-image: url('/home/rguktongole/Downloads/dance.jpg');">
+        <div class="card-body">
+            <p>Explore the rich cultural heritage through traditional dances.</p>
+        </div>
+    </div>
+</div>
+<div class="gallery-item">
+    <div class="card" style="background-image: url('/home/rguktongole/Downloads/hist.jpeg');">
+        <div class="card-body">
+            <p>Discover the fascinating history and heritage of different regions.</p>
+        </div>
+    </div>
+</div>
+<div class="gallery-item">
+    <div class="card" style="background-image: url('/home/rguktongole/Downloads/music.jpg');">
+        <div class="card-body">
+            <p>Experience the rhythms and melodies of diverse musical traditions.</p>
+        </div>
+    </div>
+</div>
+
+    </div>
+</section>
+    <!-- About Section 
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>Welcome to Culture Hub, your trusted source for accurate services. We are dedicated to providing you with the most reliable and up-to-date information on various services and their rules. Our team of experts is committed to using advanced data analysis and predictive modeling techniques to help you understand your health better. We believe that knowledge is power, and by leveraging the power of technology, we aim to empower individuals to make informed decisions about their health and well-being. Whether you're looking for information about a specific disease, seeking guidance on prevention, or curious about the latest advancements in the field of medical research, Disease Prediction is here to assist you on your journey to a healthier life. Thank you for choosing Disease Prediction as your health companion. If you have any questions or feedback, please feel free to contact us.</p>
+    </section>
+
+    <!-- Contact Section 
+    <section id="contact" class="bg">
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2>Contact Form</h2>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name:</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject:</label>
+                            <input type="text" class="form-control" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message:</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <h2>Location</h2>
+                    <div class="map-container">
+                        <iframe style="width%100;height:480px;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3136.086509754242!2d-122.41941618460535!3d37.77492957975841!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808580dd21b465b1%3A0x7186a50c562a9a6d!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1602721425149!5m2!1sen!2sus" frameborder="0" style="border:2px;" allowfullscreen="" aria-hidden="false" tabindex="0" width=100% height=100% ></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <a href="#" class="text-white">Privacy Policy</a> |
+                    <a href="/home/rguktongole/term.html" class="text-white">Terms of Use</a> |
+                    <a href="/home/rguktongole/contactme.html" style="color:blue;" class="text-white" >Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const images = document.querySelectorAll('.image-clickable');
+            images.forEach(image => {
+                image.addEventListener('click', function() {
+                    // Get the highest z-index of all images
+                    let maxZIndex = 0;
+                    images.forEach(img => {
+                        const zIndex = parseInt(window.getComputedStyle(img).getPropertyValue('z-index'));
+                        if (zIndex > maxZIndex) {
+                            maxZIndex = zIndex;
+                        }
+                    });
+
+                    // Bring the clicked image to the front
+                    image.style.zIndex = maxZIndex + 1;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
